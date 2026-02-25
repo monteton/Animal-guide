@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Перелет с питомцем без стресса — Гайд 2026</title>
+    <meta name="description"
+        content="5 фатальных ошибок при перелёте с питомцем и пошаговый план, как их избежать. Актуальный гайд 2026 года с чек-листом и требованиями авиакомпаний.">
+    <meta name="keywords"
+        content="перелет с животным, перевозка питомца самолет, правила перевозки животных, чек-лист перелет кот собака">
+    <meta property="og:title" content="Перелет с питомцем без стресса — Гайд 2026">
+    <meta property="og:description"
+        content="5 фатальных ошибок при перелёте с питомцем и пошаговый план, как их избежать.">
+    <meta property="og:image" content="images/hero.png">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Mascot -->
+    <div class="mascot" id="mascot" title="Нажми на меня!">
+        <img src="images/mascot.png" alt="Кот-пилот" width="80" height="80">
+        <div class="mascot-tooltip" id="mascotTooltip">
+            <button class="tooltip-close" id="tooltipClose" aria-label="Закрыть">&times;</button>
+            <p id="mascotTip"></p>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="images/hero-bg.png" alt="" class="hero-bg-img" loading="eager">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">Актуально на 2026 год</div>
+            <h1>Перелет с питомцем<br>без стресса и слез<br>на регистрации</h1>
+            <p class="hero-subtitle">5&nbsp;фатальных ошибок, из-за которых вашего кота или собаку не&nbsp;пустят
+                в&nbsp;самолет&nbsp;— и&nbsp;пошаговый план, как их избежать</p>
+            <a href="#lead" class="btn-primary btn-hero">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                Скачать полный чек-лист 2026
+            </a>
+            <div class="hero-scroll-hint">
+                <span>Узнайте 5 ошибок</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M19 12l-7 7-7-7" />
+                </svg>
+            </div>
+        </div>
+        <div class="hero-image-wrapper">
+            <img src="images/hero.png" alt="Счастливый кот смотрит в иллюминатор самолёта" class="hero-image"
+                loading="eager">
+        </div>
+    </section>
+
+    <!-- MISTAKES SECTION -->
+    <section class="mistakes-section" id="mistakes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Практический гайд</span>
+                <h2>5 фатальных ошибок<br>при перелете с&nbsp;питомцем</h2>
+                <p class="section-desc">Каждая из этих ошибок может стоить вам нервов, денег и&nbsp;рейса. Но все они
+                    легко предотвратимы — если знать заранее.</p>
+            </div>
+
+            <!-- Mistake 1 -->
+            <div class="mistake-card" data-aos="fade-up">
+                <div class="mistake-number">01</div>
+                <div class="mistake-body">
+                    <div class="mistake-icon">
+                        <svg viewBox="0 0 64 64" width="64" height="64">
+                            <circle cx="32" cy="32" r="30" fill="#EEF4FF" stroke="#7CB3F0" stroke-width="2" />
+                            <path d="M20 28c0-6.6 5.4-12 12-12s12 5.4 12 12v4c0 2.2-1.8 4-4 4H24c-2.2 0-4-1.8-4-4v-4z"
+                                fill="#A8D0F7" />
+                            <circle cx="26" cy="27" r="2" fill="#3B82F6" />
+                            <circle cx="38" cy="27" r="2" fill="#3B82F6" />
+                            <path d="M28 33c2 2 6 2 8 0" stroke="#3B82F6" stroke-width="2" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M18 42l6-4M46 42l-6-4" stroke="#7CB3F0" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>Лететь вслепую</h3>
+                    <p class="mistake-subtitle">Не узнать актуальные требования авиакомпании</p>
+                    <div class="mistake-details">
+                        <div class="detail-wrong">
+                            <span class="detail-icon">✗</span>
+                            <div>
+                                <strong>Как делают:</strong>
+                                <p>«Мы&nbsp;летим пет-френдли компанией» — и&nbsp;на&nbsp;этом всё. Никакого чека
+                                    правил, никаких звонков. Но&nbsp;у&nbsp;каждой авиакомпании свои ограничения
+                                    по&nbsp;породам — многим брахицефалам (мопсам, бульдогам, персидским кошкам) летать
+                                    запрещено из-за риска удушья. Плюс сезонные эмбарго: запрет на&nbsp;перевозку
+                                    в&nbsp;багаже при температуре выше&nbsp;+25°C!</p>
+                            </div>
+                        </div>
+                        <div class="detail-right">
+                            <span class="detail-icon">✓</span>
+                            <div>
+                                <strong>Как надо:</strong>
+                                <p>Проверяйте регламент конкретного перевозчика <em>до</em>&nbsp;покупки билета,
+                                    <em>в&nbsp;момент</em> бронирования и&nbsp;делайте контрольный чек
+                                    за&nbsp;72&nbsp;часа до&nbsp;вылета. Правила меняются&nbsp;— даже посреди сезона.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mistake-visual">
+                    <img src="images/rules.png" alt="Изучение правил авиакомпании" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Mistake 2 -->
+            <div class="mistake-card" data-aos="fade-up">
+                <div class="mistake-number">02</div>
+                <div class="mistake-body">
+                    <div class="mistake-icon">
+                        <svg viewBox="0 0 64 64" width="64" height="64">
+                            <circle cx="32" cy="32" r="30" fill="#FFF5EB" stroke="#F5A623" stroke-width="2" />
+                            <rect x="16" y="20" width="32" height="24" rx="4" fill="#FDDCB0" stroke="#F5A623"
+                                stroke-width="2" />
+                            <path d="M16 28h32" stroke="#F5A623" stroke-width="2" />
+                            <path d="M24 34h4M36 34h4" stroke="#F5A623" stroke-width="2" stroke-linecap="round" />
+                            <circle cx="32" cy="44" r="3" fill="#F5A623" />
+                        </svg>
+                    </div>
+                    <h3>Взять переноску «на&nbsp;глаз»</h3>
+                    <p class="mistake-subtitle">Не проверить габариты и тип контейнера</p>
+                    <div class="mistake-details">
+                        <div class="detail-wrong">
+                            <span class="detail-icon">✗</span>
+                            <div>
+                                <strong>Как делают:</strong>
+                                <p>Покупают «переноску для салона» в&nbsp;зоомагазине. Но&nbsp;если она больше хотя бы
+                                    на&nbsp;1&nbsp;см — вас развернут на&nbsp;стойке. Вес животного считается
+                                    <em>вместе</em> с&nbsp;переноской (лимит обычно 8&nbsp;кг, реже 10&nbsp;кг). Для
+                                    салона — мягкая сумка (под сиденье), для&nbsp;багажа — только жёсткий
+                                    IATA-контейнер.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="detail-right">
+                            <span class="detail-icon">✓</span>
+                            <div>
+                                <strong>Как надо:</strong>
+                                <p>Измерьте питомца и&nbsp;переноску рулеткой. Сверьте с&nbsp;правилами конкретного
+                                    тарифа авиакомпании. Запас «на&nbsp;вырост» не&nbsp;нужен — нужна точность.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mistake-visual">
+                    <div class="visual-dimensions">
+                        <div class="dim-box">
+                            <span class="dim-label">Длина</span>
+                            <span class="dim-value">≤ 55 см</span>
+                        </div>
+                        <div class="dim-box">
+                            <span class="dim-label">Ширина</span>
+                            <span class="dim-value">≤ 40 см</span>
+                        </div>
+                        <div class="dim-box">
+                            <span class="dim-label">Высота</span>
+                            <span class="dim-value">≤ 20 см</span>
+                        </div>
+                        <div class="dim-box dim-weight">
+                            <span class="dim-label">Вес с переноской</span>
+                            <span class="dim-value">≤ 8 кг</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mistake 3 -->
+            <div class="mistake-card" data-aos="fade-up">
+                <div class="mistake-number">03</div>
+                <div class="mistake-body">
+                    <div class="mistake-icon">
+                        <svg viewBox="0 0 64 64" width="64" height="64">
+                            <circle cx="32" cy="32" r="30" fill="#F0FFF4" stroke="#48BB78" stroke-width="2" />
+                            <rect x="18" y="14" width="28" height="36" rx="3" fill="#C6F6D5" stroke="#48BB78"
+                                stroke-width="2" />
+                            <path d="M24 24h16M24 30h12M24 36h14" stroke="#48BB78" stroke-width="2"
+                                stroke-linecap="round" />
+                            <circle cx="44" cy="44" r="8" fill="#48BB78" />
+                            <path d="M41 44l2 2 4-4" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Думать, что ветпаспорта достаточно</h3>
+                    <p class="mistake-subtitle">Проблемы со справками и документами</p>
+                    <div class="mistake-details">
+                        <div class="detail-wrong">
+                            <span class="detail-icon">✗</span>
+                            <div>
+                                <strong>Как делают:</strong>
+                                <p>Обычный синий ветеринарный паспорт с&nbsp;прививками — это <strong>не проездной
+                                        документ</strong>. Без микрочипа животное не существует для международной
+                                    бюрократии. Чип ставится <em>строго до</em> или в&nbsp;один день с&nbsp;прививкой
+                                    от&nbsp;бешенства. Для ЕС, ОАЭ и&nbsp;Азии часто нужен тест на&nbsp;титры антител
+                                    (сдаётся за&nbsp;несколько месяцев!).</p>
+                            </div>
+                        </div>
+                        <div class="detail-right">
+                            <span class="detail-icon">✓</span>
+                            <div>
+                                <strong>Как надо:</strong>
+                                <p>Для выезда из&nbsp;РФ нужна <strong>Форма&nbsp;№1</strong> (СНГ) или
+                                    <strong>международный ветсертификат</strong> (Форма&nbsp;5а / Евросправка).
+                                    Оформляется в&nbsp;СББЖ не&nbsp;ранее, чем за&nbsp;3-5&nbsp;дней до&nbsp;вылета.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mistake-visual">
+                    <img src="images/documents.png" alt="Ветеринарные документы" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Mistake 4 -->
+            <div class="mistake-card" data-aos="fade-up">
+                <div class="mistake-number">04</div>
+                <div class="mistake-body">
+                    <div class="mistake-icon">
+                        <svg viewBox="0 0 64 64" width="64" height="64">
+                            <circle cx="32" cy="32" r="30" fill="#FFF5F5" stroke="#FC8181" stroke-width="2" />
+                            <rect x="20" y="16" width="24" height="32" rx="4" fill="#FED7D7" stroke="#FC8181"
+                                stroke-width="2" />
+                            <circle cx="32" cy="42" r="2" fill="#FC8181" />
+                            <rect x="26" y="22" width="12" height="14" rx="2" fill="white" stroke="#FC8181"
+                                stroke-width="1.5" />
+                            <path d="M30 28h4M30 31h4" stroke="#FC8181" stroke-width="1.5" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>Купить билет себе, а&nbsp;потом вспомнить&nbsp;про&nbsp;кота</h3>
+                    <p class="mistake-subtitle">Не предупредить авиакомпанию о животном</p>
+                    <div class="mistake-details">
+                        <div class="detail-wrong">
+                            <span class="detail-icon">✗</span>
+                            <div>
+                                <strong>Как делают:</strong>
+                                <p>Покупают билет онлайн и&nbsp;приезжают с&nbsp;питомцем в&nbsp;аэропорт.
+                                    А&nbsp;на&nbsp;рейсе жёсткая квота — от&nbsp;1&nbsp;до&nbsp;5&nbsp;животных
+                                    в&nbsp;салоне. Часто действует правило антагонизма: если кто-то уже зарегистрировал
+                                    собаку, вашу кошку не&nbsp;пустят.</p>
+                            </div>
+                        </div>
+                        <div class="detail-right">
+                            <span class="detail-icon">✓</span>
+                            <div>
+                                <strong>Как надо:</strong>
+                                <p>Бронируете билет → Звоните в&nbsp;колл-центр → Запрашиваете место для питомца → Ждёте
+                                    подтверждения (до&nbsp;48ч) → Только потом оплачиваете билет и&nbsp;сбор
+                                    за&nbsp;животное.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mistake-visual">
+                    <img src="images/booking.png" alt="Бронирование с питомцем" loading="lazy">
+                    <div class="booking-steps">
+                        <div class="step-item"><span class="step-num">1</span><span>Бронь билета</span></div>
+                        <div class="step-arrow">→</div>
+                        <div class="step-item"><span class="step-num">2</span><span>Звонок</span></div>
+                        <div class="step-arrow">→</div>
+                        <div class="step-item"><span class="step-num">3</span><span>Запрос места</span></div>
+                        <div class="step-arrow">→</div>
+                        <div class="step-item"><span class="step-num">4</span><span>Подтверждение</span></div>
+                        <div class="step-arrow">→</div>
+                        <div class="step-item active"><span class="step-num">5</span><span>Оплата</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mistake 5 -->
+            <div class="mistake-card" data-aos="fade-up">
+                <div class="mistake-number">05</div>
+                <div class="mistake-body">
+                    <div class="mistake-icon">
+                        <svg viewBox="0 0 64 64" width="64" height="64">
+                            <circle cx="32" cy="32" r="30" fill="#FAF5FF" stroke="#9F7AEA" stroke-width="2" />
+                            <ellipse cx="32" cy="36" rx="14" ry="10" fill="#E9D8FD" stroke="#9F7AEA" stroke-width="2" />
+                            <circle cx="28" cy="34" r="2" fill="#9F7AEA" />
+                            <circle cx="36" cy="34" r="2" fill="#9F7AEA" />
+                            <path d="M30 38c1 1 3 1 4 0" stroke="#9F7AEA" stroke-width="1.5" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M24 28c2-4 6-6 8-6s6 2 8 6" stroke="#9F7AEA" stroke-width="2" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M18 32c-2-4 0-8 4-10M46 32c2-4 0-8-4-10" stroke="#9F7AEA" stroke-width="2"
+                                fill="none" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>Не подготовить пушистого пассажира</h3>
+                    <p class="mistake-subtitle">Игнорирование комфорта и здоровья питомца</p>
+                    <div class="mistake-details">
+                        <div class="detail-wrong">
+                            <span class="detail-icon">✗</span>
+                            <div>
+                                <strong>Как делают:</strong>
+                                <p>Забывают о&nbsp;физиологии животного. <strong>Строго запрещено</strong> давать
+                                    седативные средства перед полётом — из-за перепадов давления это может привести
+                                    к&nbsp;остановке сердца. Многие владельцы даже не&nbsp;знакомят питомца
+                                    с&nbsp;переноской заранее.</p>
+                            </div>
+                        </div>
+                        <div class="detail-right">
+                            <span class="detail-icon">✓</span>
+                            <div>
+                                <strong>Как надо:</strong>
+                                <p>Не&nbsp;кормить за&nbsp;4-6&nbsp;часов до&nbsp;вылета. Впитывающая пелёнка
+                                    на&nbsp;дно. Бирка с&nbsp;телефоном на&nbsp;переноску. И&nbsp;самое важное:
+                                    за&nbsp;2&nbsp;недели приучить питомца к&nbsp;переноске, чтобы она стала «домиком».
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mistake-visual">
+                    <img src="images/comfort.png" alt="Подготовка питомца к перелёту" loading="lazy">
+                    <div class="prep-timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-marker"></span>
+                            <div class="timeline-content">
+                                <strong>За 2 недели</strong>
+                                <p>Приучить к переноске</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-marker"></span>
+                            <div class="timeline-content">
+                                <strong>За 3-5 дней</strong>
+                                <p>Оформить ветсправки</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-marker"></span>
+                            <div class="timeline-content">
+                                <strong>За 4-6 часов</strong>
+                                <p>Прекратить кормление</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-marker"></span>
+                            <div class="timeline-content">
+                                <strong>Перед вылетом</strong>
+                                <p>Пелёнка + бирка + вода</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UPDATES 2026 SECTION -->
+    <section class="updates-section" id="updates">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Экспертиза</span>
+                <h2>О чём не пишут<br>на форумах 5-летней давности</h2>
+                <p class="section-desc">Критически важные обновления 2026&nbsp;года, которые нужно знать
+                    <em>до</em>&nbsp;начала подготовки к&nbsp;перелёту.
+                </p>
+            </div>
+
+            <div class="updates-grid">
+                <div class="update-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="update-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48">
+                            <circle cx="24" cy="24" r="22" fill="#EEF4FF" stroke="#5B9CF6" stroke-width="2" />
+                            <rect x="14" y="18" width="20" height="12" rx="3" fill="#A8D0F7" stroke="#5B9CF6"
+                                stroke-width="1.5" />
+                            <path d="M20 22v4M24 21v6M28 23v3" stroke="#5B9CF6" stroke-width="2"
+                                stroke-linecap="round" />
+                            <circle cx="36" cy="14" r="6" fill="#F56565" />
+                            <path d="M34 14h4M36 12v4" stroke="white" stroke-width="1.5" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div class="update-label">Новое</div>
+                    <h3>Обязательное чипирование<br><em>до</em> вакцинации</h3>
+                    <p>Микрочип должен быть поставлен <strong>строго до</strong> или в&nbsp;один день с&nbsp;прививкой
+                        от&nbsp;бешенства. Если порядок нарушен — вакцинация считается недействительной, и&nbsp;весь
+                        процесс придётся начинать сначала.</p>
+                </div>
+
+                <div class="update-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="update-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48">
+                            <circle cx="24" cy="24" r="22" fill="#FFF5EB" stroke="#F5A623" stroke-width="2" />
+                            <circle cx="24" cy="24" r="10" fill="#FDDCB0" stroke="#F5A623" stroke-width="1.5" />
+                            <path d="M24 18v6l4 4" stroke="#F5A623" stroke-width="2" stroke-linecap="round" />
+                            <path d="M14 10l4 2M34 10l-4 2" stroke="#F5A623" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div class="update-label">3-4 месяца</div>
+                    <h3>Титры на бешенство<br>для Европы</h3>
+                    <p>Для поездки в&nbsp;ЕС, ОАЭ и&nbsp;многие страны Азии обязателен <strong>тест на&nbsp;титры
+                            антител к&nbsp;бешенству</strong>. Сдаётся в&nbsp;аккредитованной лаборатории, результат
+                        ждать до&nbsp;3-4&nbsp;месяцев. Начинать нужно заблаговременно!</p>
+                </div>
+
+                <div class="update-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="update-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48">
+                            <circle cx="24" cy="24" r="22" fill="#FFF5F5" stroke="#FC8181" stroke-width="2" />
+                            <path d="M18 20l12 12M30 20L18 32" stroke="#FC8181" stroke-width="3"
+                                stroke-linecap="round" />
+                            <rect x="20" y="14" width="8" height="4" rx="2" fill="#FED7D7" stroke="#FC8181"
+                                stroke-width="1.5" />
+                            <path d="M24 18v8" stroke="#FC8181" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <div class="update-label">Запрет</div>
+                    <h3>Никаких седативных<br>перед полётом</h3>
+                    <p><strong>Категорически запрещено</strong> давать животным седативные препараты. При перепадах
+                        давления в&nbsp;кабине это может привести к&nbsp;остановке дыхания и сердца. Только естественное
+                        успокоение и&nbsp;привычная переноска.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHECKLIST SECTION -->
+    <section class="checklist-section" id="checklist">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Микро-инструкция</span>
+                <h2>Собери сумку пушистому 🧳</h2>
+                <p class="section-desc">Интерактивный чек-лист — отмечайте выполненные пункты и&nbsp;убедитесь, что
+                    ничего не забыли перед поездкой в&nbsp;аэропорт.</p>
+            </div>
+
+            <div class="checklist-wrapper">
+                <div class="checklist-card" data-aos="fade-up">
+                    <h3 class="checklist-category">📦 В переноску</h3>
+                    <label class="check-item" id="check-1">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Впитывающие пелёнки (2-3 шт.)</span>
+                    </label>
+                    <label class="check-item" id="check-2">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Поилка-непроливайка</span>
+                    </label>
+                    <label class="check-item" id="check-3">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Любимая <strong>непищащая</strong> игрушка</span>
+                    </label>
+                    <label class="check-item" id="check-4">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Привычная подстилка/одеялко</span>
+                    </label>
+                </div>
+
+                <div class="checklist-card" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="checklist-category">🏷️ На переноску</h3>
+                    <label class="check-item" id="check-5">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Бирка с именем питомца</span>
+                    </label>
+                    <label class="check-item" id="check-6">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Телефон владельца на бирке</span>
+                    </label>
+                    <label class="check-item" id="check-7">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Стикер «LIVE ANIMAL» (для багажа)</span>
+                    </label>
+                </div>
+
+                <div class="checklist-card" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="checklist-category">📋 Документы</h3>
+                    <label class="check-item" id="check-8">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Ветеринарный паспорт</span>
+                    </label>
+                    <label class="check-item" id="check-9">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Форма №1 / Международный ветсертификат</span>
+                    </label>
+                    <label class="check-item" id="check-10">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Результат теста на титры (для Европы)</span>
+                    </label>
+                    <label class="check-item" id="check-11">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Подтверждение от авиакомпании</span>
+                    </label>
+                </div>
+
+                <div class="checklist-card" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="checklist-category">✈️ Перед выездом</h3>
+                    <label class="check-item" id="check-12">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Не кормить за 4-6 часов</span>
+                    </label>
+                    <label class="check-item" id="check-13">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Дать немного воды</span>
+                    </label>
+                    <label class="check-item" id="check-14">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Спокойная прогулка перед поездкой</span>
+                    </label>
+                    <label class="check-item" id="check-15">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="check-text">Контрольный звонок: чек правил за 72ч</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="checklist-progress" data-aos="fade-up">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <span class="progress-text" id="progressText">0 из 15 выполнено</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEAD MAGNET / FOOTER -->
+    <section class="lead-section" id="lead">
+        <div class="container">
+            <div class="lead-card" data-aos="fade-up">
+                <div class="lead-content">
+                    <span class="section-tag">Бесплатно</span>
+                    <h2>Готовы к&nbsp;полету?</h2>
+                    <p>Сохраните этот гайд, чтобы ничего не&nbsp;забыть. Мы&nbsp;пришлём удобный
+                        <strong>PDF-чек-лист</strong> со&nbsp;всеми актуальными ссылками на&nbsp;стандарты IATA
+                        и&nbsp;требованиями топ-10&nbsp;авиакомпаний.
+                    </p>
+
+                    <form class="lead-form" id="leadForm">
+                        <div class="form-group">
+                            <input type="email" id="emailInput" placeholder="Ваш email" required autocomplete="email"
+                                aria-label="Email адрес">
+                            <button type="submit" class="btn-primary btn-submit" id="submitBtn">
+                                <span>Получить чек-лист</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="form-success" id="formSuccess">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#48BB78"
+                                stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                            <span>Отлично! Чек-лист уже летит к вам на почту ✈️</span>
+                        </div>
+                        <p class="form-note">Никакого спама. Только полезные материалы о перелётах с&nbsp;питомцами.</p>
+                    </form>
+
+                    <div class="lead-divider">
+                        <span>или</span>
+                    </div>
+
+                    <a href="#" class="btn-telegram" id="telegramBtn">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.94 8.19l-1.97 9.28c-.15.67-.54.83-1.09.52l-3.01-2.22-1.45 1.4c-.16.16-.3.3-.61.3l.21-3.05 5.55-5.01c.24-.21-.05-.33-.37-.13l-6.86 4.32-2.96-.92c-.64-.2-.66-.64.14-.95l11.57-4.46c.53-.2 1-.05 .85.92z" />
+                        </svg>
+                        <span>Перейти в Telegram-бот</span>
+                    </a>
+                </div>
+                <div class="lead-visual">
+                    <img src="images/hero.png" alt="Кот путешественник" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 · Гайд по перелётам с питомцами</p>
+            <p class="footer-note">Информация актуальна на февраль 2026&nbsp;года. Всегда уточняйте требования
+                у&nbsp;вашей авиакомпании.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
