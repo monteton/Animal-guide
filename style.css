@@ -1186,6 +1186,250 @@ h4 {
     color: var(--neutral-700);
 }
 
+/* ===== RESPONSIVE: MOBILE ===== */
+@media (max-width: 639px) {
+
+    /* Global mobile spacing */
+    .container {
+        padding: 0 var(--space-md);
+    }
+
+    /* Hero on mobile */
+    .hero {
+        padding: var(--space-2xl) var(--space-md);
+        min-height: 90vh;
+    }
+
+    .hero h1 {
+        font-size: 1.75rem;
+    }
+
+    .hero-subtitle {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .btn-hero {
+        font-size: 0.95rem;
+        padding: 14px 24px;
+    }
+
+    .hero-image-wrapper {
+        display: none;
+    }
+
+    .hero-scroll-hint {
+        margin-top: var(--space-xl);
+    }
+
+    /* Mistakes cards */
+    .mistakes-section {
+        padding: var(--space-2xl) 0;
+    }
+
+    .mistake-card {
+        padding: var(--space-lg);
+        margin-bottom: var(--space-lg);
+        gap: var(--space-lg);
+    }
+
+    .mistake-number {
+        font-size: 4rem;
+        right: var(--space-md);
+    }
+
+    .mistake-body h3 {
+        font-size: 1.2rem;
+    }
+
+    .mistake-subtitle {
+        font-size: 0.85rem;
+        margin-bottom: var(--space-md);
+    }
+
+    .detail-wrong,
+    .detail-right {
+        padding: var(--space-md);
+        gap: var(--space-sm);
+    }
+
+    .detail-icon {
+        width: 24px;
+        height: 24px;
+        font-size: 0.75rem;
+    }
+
+    .detail-wrong p,
+    .detail-right p {
+        font-size: 0.88rem;
+        line-height: 1.6;
+    }
+
+    .detail-wrong strong,
+    .detail-right strong {
+        font-size: 0.8rem;
+    }
+
+    /* Mistake visuals single column */
+    .mistake-visual {
+        flex-direction: column;
+        gap: var(--space-lg);
+    }
+
+    .mistake-visual img {
+        max-height: 220px;
+        width: 100%;
+    }
+
+    /* Dimensions grid */
+    .visual-dimensions {
+        max-width: 100%;
+    }
+
+    .dim-value {
+        font-size: 1.1rem;
+    }
+
+    /* Booking steps: compact grid on mobile */
+    .booking-steps {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-sm);
+        width: 100%;
+    }
+
+    .step-arrow {
+        display: none;
+    }
+
+    .step-item {
+        min-width: 0;
+        padding: var(--space-sm) 4px;
+        font-size: 0.75rem;
+    }
+
+    .step-num {
+        width: 24px;
+        height: 24px;
+        font-size: 0.75rem;
+    }
+
+    /* Last 2 items center in second row */
+    .step-item:nth-child(n+7) {
+        grid-column: span 1;
+    }
+
+    /* Timeline */
+    .prep-timeline {
+        padding-left: var(--space-lg);
+    }
+
+    .timeline-marker {
+        left: calc(-1 * var(--space-lg) + 2px);
+        width: 12px;
+        height: 12px;
+    }
+
+    .timeline-content strong {
+        font-size: 0.8rem;
+    }
+
+    .timeline-content p {
+        font-size: 0.85rem;
+    }
+
+    /* Section headers */
+    .section-header {
+        margin-bottom: var(--space-xl);
+    }
+
+    .section-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .section-desc {
+        font-size: 0.95rem;
+    }
+
+    /* Updates */
+    .updates-section {
+        padding: var(--space-2xl) 0;
+    }
+
+    .update-card {
+        padding: var(--space-lg);
+    }
+
+    .update-card h3 {
+        font-size: 1.05rem;
+    }
+
+    .update-card p {
+        font-size: 0.88rem;
+    }
+
+    /* Checklist */
+    .checklist-section {
+        padding: var(--space-2xl) 0;
+    }
+
+    .checklist-card {
+        padding: var(--space-lg);
+    }
+
+    .checklist-category {
+        font-size: 1rem;
+    }
+
+    .check-text {
+        font-size: 0.88rem;
+    }
+
+    /* Lead section */
+    .lead-section {
+        padding: var(--space-2xl) 0;
+    }
+
+    .lead-card {
+        padding: var(--space-lg);
+    }
+
+    .lead-content h2 {
+        font-size: 1.5rem;
+    }
+
+    .lead-content>p {
+        font-size: 0.95rem;
+    }
+
+    .lead-visual img {
+        max-height: 200px;
+    }
+
+    /* Mascot smaller on mobile */
+    .mascot {
+        bottom: 16px;
+        right: 16px;
+    }
+
+    .mascot img {
+        width: 56px;
+        height: 56px;
+    }
+
+    .mascot-tooltip {
+        width: 240px;
+        padding: var(--space-md);
+        font-size: 0.82rem;
+        right: -8px;
+    }
+
+    /* Footer */
+    .footer {
+        font-size: 0.82rem;
+    }
+}
+
 /* ===== RESPONSIVE: TABLET ===== */
 @media (min-width: 640px) {
     .form-group {
